@@ -1,0 +1,15 @@
+poe2-latency
+poe2-latency-windows
+poe2-latency-offline
+poe2-latency-tool
+poe2-latency-graphics-settings
+poe2-latency-performance-presets
+poe2-latency-config-tweaker
+poe2-latency-optimizer
+poe2-latency-optimizer-windows
+poe2-latency-network-tweaks
+poe2-latency-server-selection
+poe2-latency-ping-monitor
+poe2-latency-test-run-log
+poe2-latency-preset-library
+poe2-latency-compare
